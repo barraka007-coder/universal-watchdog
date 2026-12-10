@@ -6,6 +6,8 @@ Initial standalone Universal Watchdog snapshot.
 
 ### Added
 
+- MIT license with SPDX package metadata and license text included in source/wheel distributions.
+
 - Empty initial tab; concurrent monitoring tabs, symbol-prefix filtering and safe tab removal while retaining local history.
 - Public USDT spot catalogues and adapters for MEXC, Bitget, Gate.io, Binance, Kraken and Coinbase.
 - Liquidity and trade metrics, sell simulation, BTC benchmark, SQLite history, alerts and CSV/text exports.

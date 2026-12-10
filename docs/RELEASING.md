@@ -2,7 +2,7 @@
 
 Version 0.2.0 is an early preview. This repository is prepared for a source release; no Windows executable or PyPI upload is produced automatically.
 
-1. Confirm the chosen license, README language links, version and changelog.
+1. Confirm that the MIT license is included, and check README language links, version and changelog.
 2. From a clean checkout, install development tools and run `python -m pytest -q`, `python -m compileall -q universal_watchdog` and `python -m build`.
 3. Test the Windows launcher, an empty first-run tab, token search/add/remove, chart views, export and restart. Keep GUI/live tests isolated from personal data.
 4. Inspect `git ls-files`: local configuration, data, exports, logs, environments and internal handoff notes must be absent. Build artifacts belong in `dist/`, not in a source commit.

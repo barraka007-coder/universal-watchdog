@@ -97,3 +97,7 @@ python -m venv .venv
 Tests use synthetic fixtures and mocked API responses, not live exchange traffic. GitHub Actions is configured to run offline tests on Windows and Linux with Python 3.12 and 3.13. Local test results do not prove continuous exchange availability or full historical coverage.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md), [CHANGELOG.md](CHANGELOG.md) and [docs/RELEASING.md](docs/RELEASING.md).
+
+## License
+
+Released under the [MIT License](LICENSE). Copyright (c) 2026 Barraquiel.

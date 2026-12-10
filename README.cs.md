@@ -97,3 +97,7 @@ python -m venv .venv
 Testy používají syntetická data a simulované odpovědi API. GitHub Actions je připraven pro offline testy Windows/Linux na Pythonu 3.12/3.13. Lokální testy nedokazují stálou dostupnost burz ani kompletní historické pokrytí.
 
 Další dokumentace: [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md), [CHANGELOG.md](CHANGELOG.md), [docs/RELEASING.md](docs/RELEASING.md).
+
+## Licence
+
+Projekt je vydáván pod [licencí MIT](LICENSE). Copyright (c) 2026 Barraquiel.

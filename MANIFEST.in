@@ -11,3 +11,4 @@ prune .venv
 prune .git
 include requirements-dev.txt .gitignore .gitattributes .editorconfig
 recursive-include .github *.yml *.md
+include LICENSE

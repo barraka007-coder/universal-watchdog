@@ -1,0 +1,14 @@
+name: Feature request
+description: Suggest an improvement.
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: Problem and proposed behavior
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Public data sources or examples
+      description: If applicable, link official API documentation and describe coverage/limits.

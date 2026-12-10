@@ -1,0 +1,39 @@
+{
+  "refresh_seconds": 60,
+  "history_days": 90,
+  "notifications": true,
+  "tokens": [],
+  "history_minutes": 180,
+  "default_sell_amount": 10000,
+  "fee_percent": 0.1,
+  "retention_days": {
+    "books": 180,
+    "candles": 30,
+    "trades": 8,
+    "hourly_candles": 730,
+    "daily_metrics": 730
+  },
+  "venues": [
+    "MEXC",
+    "Bitget",
+    "Gate.io",
+    "Binance",
+    "Kraken",
+    "Coinbase"
+  ],
+  "thresholds": {
+    "trades_drop_percent": 50,
+    "volume_drop_percent": 50,
+    "bid_depth_drop_percent": 40,
+    "spread_multiplier": 2,
+    "slippage_multiplier": 2,
+    "relative_underperformance_pp": 10,
+    "seasonal_activity_drop_percent": 50,
+    "critical_trades_drop_percent": 80,
+    "critical_volume_drop_percent": 80,
+    "critical_bid_depth_drop_percent": 70,
+    "critical_spread_multiplier": 4,
+    "critical_slippage_multiplier": 4,
+    "critical_relative_underperformance_pp": 30
+  }
+}

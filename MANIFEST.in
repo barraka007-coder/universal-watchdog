@@ -1,0 +1,13 @@
+include config.example.json
+include README.cs.md DATA_SOURCES.md CHANGELOG.md CONTRIBUTING.md SECURITY.md
+include *.bat
+recursive-include docs *.md
+recursive-include tests *.py
+exclude config.json PROJECT_STATE.md NEXT_STEPS.md
+prune data
+prune exports
+prune logs
+prune .venv
+prune .git
+include requirements-dev.txt .gitignore .gitattributes .editorconfig
+recursive-include .github *.yml *.md

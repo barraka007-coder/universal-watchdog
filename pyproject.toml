@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "universal-watchdog"
+version = "0.2.0"
+description = "Local public-market liquidity and trading-activity monitor"
+readme = "README.md"
+requires-python = ">=3.12"
+authors = [{name = "Barraquiel"}]
+dependencies = []
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: End Users/Desktop",
+    "Operating System :: Microsoft :: Windows",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Office/Business :: Financial",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10", "build>=1.2,<2"]
+
+[project.gui-scripts]
+universal-watchdog = "universal_watchdog.app:main"
+
+[tool.setuptools.packages.find]
+include = ["universal_watchdog*"]
+
+[tool.setuptools.package-data]
+universal_watchdog = ["config.example.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
